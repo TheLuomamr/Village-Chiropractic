@@ -35,8 +35,8 @@
       <div class="wrap">
         <span class="eyebrow">Get in touch</span>
         <h1>Contact us</h1>
-        <p>Call or send a message and we will get back to you to set up your visit.</p>
-        <div class="actions"><a class="btn light" href="#new-patient">New patient? Request your first visit</a></div>
+        <p>Call or email us and we will get back to you to set up your visit.</p>
+        <div class="actions"><a class="btn light" href="tel:+12059676776">Call (205) 967-6776</a><a class="btn outline-light" href="mailto:backontrackbham@gmail.com">Email us</a></div>
       </div>
     </section>
 
@@ -62,8 +62,9 @@
                     d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
                 </svg></span>
               <div>
-                <h2>Call</h2>
-                <p><a href="tel:+12059676776">(205) 967-6776</a></p>
+                <h2>Call or email</h2>
+                <p><a href="tel:+12059676776">(205) 967-6776</a><br><a
+                    href="mailto:backontrackbham@gmail.com">backontrackbham@gmail.com</a></p>
               </div>
             </div>
             <div class="info-item">
@@ -78,14 +79,32 @@
               </div>
             </div>
           </div>
-          <form class="form-card" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+          <div class="form-card">
+            <h2>Book your visit</h2>
+            <p>New patients are always welcome. Give us a call during office hours or send us an email, and we will
+              get back to you to schedule your first visit.</p>
+            <p class="form-note">We go over your full health history in person, so please don't include detailed
+              medical information in your email.</p>
+            <div class="actions">
+              <a class="btn" href="tel:+12059676776">Call (205) 967-6776</a>
+              <a class="btn ghost" href="mailto:backontrackbham@gmail.com">Email us</a>
+            </div>
+          </div>
+          <!-- CONTACT FORM: paused for now, kept for later.
+               It sends through Web3Forms (access key below) and was tested working for general and new-patient messages.
+               To turn it back on: delete the "Book your visit" card above, then remove this comment line and the
+               matching "END CONTACT FORM" line below. The script in js/main.js and the styles in css/style.css are still in place.
+          <form class="form-card" id="contact-form" action="https://api.web3forms.com/submit" method="post">
             <h2>Send us a message</h2>
             <fieldset class="form-type" id="new-patient">
               <legend>I am a…</legend>
               <label><input type="radio" name="form_type" value="General question" checked> General question</label>
               <label><input type="radio" name="form_type" value="New patient request"> New patient</label>
             </fieldset>
-            <input type="hidden" name="_subject" value="Website message">
+            <input type="hidden" name="access_key" value="6a89d271-17db-4c02-92a4-b5fc276b4599">
+            <input type="hidden" name="subject" value="Back On Track - New Message">
+            <input type="hidden" name="from_name" value="Back on Track website">
+            <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
             <label for="name">Name</label>
             <input id="name" name="name" required autocomplete="name">
             <label for="email">Email</label>
@@ -119,7 +138,9 @@
             <label for="message"><span class="message-label">How can we help?</span></label>
             <textarea id="message" name="message" rows="5" required></textarea>
             <button class="btn" type="submit">Send message</button>
+            <p class="form-status" role="status" aria-live="polite" hidden></p>
           </form>
+          END CONTACT FORM -->
         </div>
         <iframe class="map" title="Map to Back on Track" loading="lazy"
           src="https://www.google.com/maps?q=2031+B+Cahaba+Road,+Mountain+Brook,+AL+35223&output=embed"></iframe>
@@ -136,7 +157,8 @@
         <h3>Visit</h3>2031 B Cahaba Road<br>Mountain Brook, AL 35223
       </div>
       <div>
-        <h3>Contact</h3><a href="tel:+12059676776">(205) 967-6776</a>
+        <h3>Contact</h3><a href="tel:+12059676776">(205) 967-6776</a><br><a
+          href="mailto:backontrackbham@gmail.com">backontrackbham@gmail.com</a>
       </div>
       <div>
         <h3>Hours</h3>Monday–Thursday<br>8:00am–12:30pm<br>1:30pm–5:30pm
