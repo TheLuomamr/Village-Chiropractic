@@ -4,8 +4,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Services | Village Chiropractic</title>
-  <meta name="description" content="Chiropractic and acupuncture services offered at Village Chiropractic.">
+  <title>Services | Back on Track</title>
+  <meta name="description" content="Chiropractic, acupuncture, dry needling and massage therapy at Back on Track in Mountain Brook, AL.">
+  <link rel="icon" type="image/png" href="images/back-on-track-mark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap"
@@ -16,14 +17,14 @@
 <body>
   <div class="topbar">
     <div class="wrap">
-      <span>Call us: <a href="tel:+15555555555">(555) 555-5555</a></span>
-      <span class="hours">Mon–Fri 8am–6pm · Sat 9am–12pm</span>
+      <span>Call us: <a href="tel:+12059676776">(205) 967-6776</a></span>
+      <span class="hours">Mon–Thu 8:00am–12:30pm &amp; 1:30pm–5:30pm</span>
     </div>
   </div>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html"><img src="images/logo-spine.png" alt="Village Chiropractic" width="1195"
-          height="692"></a>
+      <a class="brand" href="index.html"><img src="images/back-on-track-horizontal.png" alt="Back on Track"
+          width="1212" height="280"></a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html"
           aria-current="page">Services</a><a href="contact.html">Contact</a><a class="btn" href="contact.html">Book a
@@ -35,14 +36,15 @@
       <div class="wrap">
         <span class="eyebrow">What we offer</span>
         <h1>Services</h1>
-        <p>Hands-on chiropractic care and acupuncture, tailored to how you live, work, and play.</p>
+        <p>Chiropractic, acupuncture, dry needling and massage therapy. Each works on its own, and they work even
+          better together.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="wrap">
         <div class="service-list">
-          <div class="card">
+          <div class="card" id="chiropractic">
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="8" y="2" width="8" height="4" rx="1.5" />
@@ -51,45 +53,27 @@
                 <path d="M12 20v2" />
               </svg></span>
             <div>
-              <h2>Spinal adjustments</h2>
-              <p>Gentle manual adjustments to improve joint movement and ease pain.</p>
+              <h2>Chiropractic</h2>
+              <p>Spinal and joint adjustments for back, neck and hip pain, and for stiffness that limits how you move.
+                Care focuses on how the movement of your spine and joints affects your muscles and nerves, with the
+                goal of less pain and easier everyday movement.</p>
+              <h3>Helps with</h3>
+              <ul>
+                <li>Low back, mid back and neck pain</li>
+                <li>Stiffness from desk work, driving or sleeping awkwardly</li>
+                <li>Tension headaches that start in the neck</li>
+                <li>Hip and SI joint discomfort</li>
+                <li>Sports strains and everyday overuse</li>
+              </ul>
+              <h3>What to expect</h3>
+              <p>A history and physical exam looks at your posture, range of motion and where it hurts. Treatment is
+                usually a gentle, controlled adjustment, sometimes with soft tissue work or exercises to do at home.
+                You stay clothed, and you can ask to stop or change technique at any time.</p>
+              <div class="service-meta"><span>15–30 min visits</span><span>First visit about 45 min</span><span>Wear
+                  comfortable clothing</span><span>Pairs well with massage &amp; dry needling</span></div>
             </div>
           </div>
-          <div class="card">
-            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
-              </svg></span>
-            <div>
-              <h2>Neck and back pain care</h2>
-              <p>Treatment plans for acute and long-term pain.</p>
-            </div>
-          </div>
-          <div class="card">
-            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="5" />
-                <path
-                  d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
-              </svg></span>
-            <div>
-              <h2>Headache care</h2>
-              <p>Relief for tension and neck-related headaches.</p>
-            </div>
-          </div>
-          <div class="card">
-            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="2" y="3" width="20" height="14" rx="2" />
-                <line x1="8" y1="21" x2="16" y2="21" />
-                <line x1="12" y1="17" x2="12" y2="21" />
-              </svg></span>
-            <div>
-              <h2>Posture and ergonomic advice</h2>
-              <p>Practical changes for your desk, car, and daily routine.</p>
-            </div>
-          </div>
-          <div class="card highlight">
+          <div class="card" id="acupuncture">
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M3 21l11-11" />
@@ -98,20 +82,72 @@
               </svg></span>
             <div>
               <h2>Acupuncture</h2>
-              <p>Fine, sterile needles placed at targeted points to ease pain, release muscle tension, and support
-                healing. Use it on its own or alongside your chiropractic care.</p>
+              <p>Fine, single-use needles placed at selected points to support pain relief and relaxation.</p>
+              <h3>Helps with</h3>
+              <ul>
+                <li>Chronic or recurring pain in the back, neck or knees</li>
+                <li>Tension and migraine-type headaches</li>
+                <li>Stress, poor sleep and tension</li>
+                <li>Support while recovering from an injury</li>
+              </ul>
+              <h3>What to expect</h3>
+              <p>Sterile, single-use needles about as thin as a hair stay in for 20 to 30 minutes while you rest. A
+                short course of visits is common. Eat a light meal beforehand and wear loose sleeves.</p>
+              <p>Please let us know if you are pregnant, take blood thinners or have a pacemaker.</p>
+              <div class="service-meta"><span>20–40 min visits</span><span>Pairs well with chiropractic &amp;
+                  massage</span></div>
             </div>
           </div>
-          <div class="card">
+          <div class="card" id="dry-needling">
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="4" r="2" />
-                <path d="M4 9l8 2 8-2" />
-                <path d="M12 11v4l-3 6M12 15l3 6" />
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="5" />
+                <circle cx="12" cy="12" r="1" />
               </svg></span>
             <div>
-              <h2>Exercise and stretching plans</h2>
-              <p>Simple at-home routines that support your recovery.</p>
+              <h2>Dry needling</h2>
+              <p>Targeted needle treatment for tight, knotted muscle that won't release with stretching alone.</p>
+              <p>It uses the same kind of needle as acupuncture, but dry needling works locally on a trigger point in a
+                tight muscle, guided by your exam. Acupuncture works at traditional points across the body.</p>
+              <h3>Helps with</h3>
+              <ul>
+                <li>Tight shoulders, upper back and neck</li>
+                <li>Muscle pain from running, lifting or repetitive work</li>
+                <li>Limited motion from muscle guarding</li>
+                <li>Tightness that lingers after an injury has healed</li>
+              </ul>
+              <h3>What to expect</h3>
+              <p>A brief twitch or cramp in the muscle is normal. Soreness for 24 to 48 hours is typical; light movement
+                and plenty of water help afterward.</p>
+              <div class="service-meta"><span>20–40 min visits</span><span>Pairs well with chiropractic &amp;
+                  massage</span></div>
+            </div>
+          </div>
+          <div class="card highlight" id="massage">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8" />
+                <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" />
+              </svg></span>
+            <div>
+              <h2>Massage therapy</h2>
+              <p>Swedish, deep tissue and focused work to ease muscle tension, improve circulation and support
+                recovery.</p>
+              <h3>Styles</h3>
+              <ul>
+                <li><strong>Swedish:</strong> long, flowing strokes for relaxation and general tension</li>
+                <li><strong>Deep tissue:</strong> slower, firmer work on deeper layers of muscle and connective tissue
+                </li>
+                <li><strong>Focused or injury work:</strong> concentrated time on one area, such as the neck and
+                  shoulders or low back</li>
+              </ul>
+              <h3>What to expect</h3>
+              <p>Your therapist asks about pressure, problem areas and anything to avoid. You undress to your comfort
+                level and stay draped throughout. Pressure ranges from light to firm, your choice. Arrive 5 to 10
+                minutes early and drink water afterward.</p>
+              <div class="service-meta"><span>30, 60 or 90 min sessions</span><span>Pairs well with chiropractic &amp;
+                  dry needling</span></div>
             </div>
           </div>
         </div>
@@ -123,21 +159,24 @@
         <div class="center">
           <span class="eyebrow">New patients</span>
           <h2>What to expect on your first visit</h2>
-          <p class="section-intro">Bring your insurance card and a list of current medications. Edit this section with
-            your fees and accepted insurance.</p>
+          <p class="section-intro">Every new patient starts the same way, whatever brings you in.</p>
         </div>
         <div class="steps">
           <div>
-            <h3>Health history</h3>
-            <p>We talk through your symptoms, history, and goals.</p>
+            <h3>Conversation</h3>
+            <p>We talk through your history and your goals.</p>
           </div>
           <div>
             <h3>Exam</h3>
-            <p>A careful exam to find what is causing your pain.</p>
+            <p>A careful exam to understand what is going on.</p>
           </div>
           <div>
-            <h3>Clear explanation</h3>
-            <p>We explain what we find and the options for your care.</p>
+            <h3>Your plan</h3>
+            <p>We explain what we find and recommend a plan.</p>
+          </div>
+          <div>
+            <h3>Treatment</h3>
+            <p>We start treatment only after you agree.</p>
           </div>
         </div>
       </div>
@@ -146,34 +185,34 @@
     <section class="cta">
       <div class="wrap">
         <div>
-          <h2>Ready to feel better?</h2>
+          <h2>Ready to get back on track?</h2>
           <p>Book your first visit today. We will take it from there.</p>
         </div>
         <div class="actions">
           <a class="btn" href="contact.html">Book a visit</a>
-          <a class="btn outline-light" href="tel:+15555555555">(555) 555-5555</a>
+          <a class="btn outline-light" href="tel:+12059676776">(205) 967-6776</a>
         </div>
       </div>
     </section>
   </main>
   <footer class="site-footer">
     <div class="wrap cols">
-      <div><img class="footer-logo" src="images/logo-spine.png" alt="Village Chiropractic" width="1195"
-          height="692" loading="lazy">
-        <p>Gentle, personal chiropractic care and acupuncture for the whole family.</p>
+      <div><img class="footer-logo" src="images/back-on-track-horizontal.png" alt="Back on Track" width="1212"
+          height="280" loading="lazy">
+        <p>Chiropractic, acupuncture, dry needling and massage therapy, from one team.</p>
       </div>
       <div>
-        <h3>Visit</h3>123 Main Street<br>Your Town, ST 00000
+        <h3>Visit</h3>2031 B Cahaba Road<br>Mountain Brook, AL 35223
       </div>
       <div>
-        <h3>Contact</h3><a href="tel:+15555555555">(555) 555-5555</a><br><a
-          href="mailto:hello@example.com">hello@example.com</a>
+        <h3>Contact</h3><a href="tel:+12059676776">(205) 967-6776</a>
       </div>
       <div>
-        <h3>Hours</h3>Mon–Fri 8am–6pm<br>Sat 9am–12pm<br>Closed Sunday
+        <h3>Hours</h3>Monday–Thursday<br>8:00am–12:30pm<br>1:30pm–5:30pm
       </div>
     </div>
-    <p class="wrap small">&copy; <span id="year">2026</span> Village Chiropractic. All rights reserved.</p>
+    <p class="wrap small">&copy; <span id="year">2026</span> Back on Track. All rights reserved. Information on this
+      site is general and does not replace an exam or medical advice. Results vary.</p>
   </footer>
   <script src="js/main.js"></script>
 </body>
